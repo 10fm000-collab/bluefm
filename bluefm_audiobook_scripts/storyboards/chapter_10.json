@@ -1,0 +1,159 @@
+{
+  "project_name": "chapter_10_anime",
+  "chapter_key": "chapter_10",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202750,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "formal_dark": { "outfit": "plain dark kimono-style formal robe with a simple sash, small golden emblem at the collar, hair combed back", "ref_images": [] },
+        "travel_road": { "outfit": "dark travel robe with a cloth belt, forearm wraps, a small leather pouch at the hip, faint gold shimmer at the fists", "ref_images": [] }
+      }
+    },
+    "shivendra": {
+      "base": "48-year-old anime male clan elder, heavy powerful build, light skin, thick black hair streaked grey and swept back, hard narrow eyes, strong jaw, short moustache.",
+      "looks": {
+        "anger_robe": { "outfit": "deep maroon formal robe with a broad dark sash, heavy silver clasp, black under-robe", "ref_images": [] },
+        "scheming_robe": { "outfit": "dark maroon house robe loosened at the neck, no sash, hair slightly dishevelled, seated on a floor cushion", "ref_images": [] }
+      }
+    },
+    "trilok": {
+      "base": "60-year-old anime male clan head, tall and thin, light skin, silver-streaked hair tied back, calm deep-set eyes, short moustache, dignified presence.",
+      "looks": {
+        "clan_head_robe": { "outfit": "long formal charcoal robe with a wide sash and a plain silver clasp, simple wooden staff", "ref_images": [] },
+        "night_robe": { "outfit": "dark slate house robe with a soft sash, no staff, hair loose over the shoulders", "ref_images": [] }
+      }
+    },
+    "veer": {
+      "base": "40-year-old anime male warrior leader, tall and lean, tanned skin, black hair tied in a short knot, narrow sharp eyes, calm cruel mouth, thin scar along the jaw.",
+      "looks": {
+        "black_coat": { "outfit": "long black travel coat over a dark chest wrap, wide cloth belt, silver bracers, blade at the hip", "ref_images": [] }
+      }
+    },
+    "elder": {
+      "base": "middle-aged and older anime clan men and women, greying hair, formal posture, faces varied but kept small in frame.",
+      "looks": {
+        "council_robe": { "outfit": "dark grey and brown formal robes with wide sashes, one plain hairpin", "ref_images": [] }
+      }
+    },
+    "guard": {
+      "base": "adult anime male guards, broad build, plain faces under dark hoods.",
+      "looks": {
+        "black_guard": { "outfit": "black hooded travel uniform with a cloth mask at the neck, short blade at the hip, leather wraps", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202751,
+      "characters": [ { "id": "trilok", "look": "clan_head_robe" }, { "id": "shivendra", "look": "anger_robe" } ],
+      "scene": "Open field below a mountain cliff at dusk, lantern poles, long banners, crowd recoiling in a wide circle, dust hanging in the amber light.",
+      "action": "Trilok drives a single open palm into Shivendra's crimson aura, forcing him sliding back across the grass.",
+      "shot": "Wide dynamic shot with a burst of light between them, low amber sun, intervention mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202752,
+      "characters": [ { "id": "elder", "look": "council_robe" }, { "id": "lakshya", "look": "formal_dark" } ],
+      "scene": "Same open dusk field, rows of clan members and elders standing in formal lines, banners lifted, warm lantern light beginning to glow.",
+      "action": "The elders and clan members bow deeply with lowered heads while Lakshya stands at the front holding the golden emblem.",
+      "shot": "Wide centred shot with the bowing rows framing him, golden dusk glow, reverence mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202753,
+      "characters": [ { "id": "shivendra", "look": "anger_robe" }, { "id": "trilok", "look": "clan_head_robe" } ],
+      "scene": "Same dusk field, a small bronze emblem lying on the grass in the foreground, trampled grass, lanterns behind.",
+      "action": "Shivendra tosses the bronze emblem to the ground and turns his back, walking away while Trilok's face falls.",
+      "shot": "Wide shot from a low angle with the emblem large in the foreground, cold blue dusk, rupture mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202754,
+      "characters": [ { "id": "trilok", "look": "night_robe" }, { "id": "lakshya", "look": "formal_dark" } ],
+      "scene": "Quiet tatami room of the estate at night, open shoji showing a moonlit garden, a single low lamp, two floor cushions.",
+      "action": "Trilok leans closer and speaks urgently while Lakshya kneels opposite him, listening with a tight jaw.",
+      "shot": "Low intimate two-shot across the lamp, warm lamp against cool moonlight, warning mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202755,
+      "characters": [ { "id": "shivendra", "look": "scheming_robe" }, { "id": "elder", "look": "council_robe" } ],
+      "scene": "Dim interior hall of a separate house at night, sliding doors half open, low lanterns, several seated figures in shadow.",
+      "action": "Shivendra sits with a cold smirk while the clan leaders of his line lean in around him, listening closely.",
+      "shot": "Medium wide shot from across the room, low warm lanterns and heavy shadow, conspiracy mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202756,
+      "characters": [ { "id": "shivendra", "look": "scheming_robe" }, { "id": "elder", "look": "council_robe" } ],
+      "scene": "Same dim hall, a map unrolled on the floorboards, lamp light pooling on it, blurred shapes of kneeling men.",
+      "action": "Shivendra taps the map twice with one finger, his smile widening, while the men around him straighten in surprise.",
+      "shot": "High angle close shot on the map and his hand, warm lamp glow, plot-thickens mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202757,
+      "characters": [ { "id": "veer", "look": "black_coat" } ],
+      "scene": "Stone-paved estate gate at night, line of horse-drawn carriages with paper lanterns, war horses stamping, mist along the road, tall dark mountains behind.",
+      "action": "Veer stands at the head of the convoy with one hand raised, signalling the line of carriages to roll out.",
+      "shot": "Wide low angle shot down the convoy, lantern glow vanishing into blue mist, ominous departure mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202758,
+      "characters": [ { "id": "veer", "look": "black_coat" }, { "id": "lakshya", "look": "travel_road" } ],
+      "scene": "Mountain road at night, a carriage rattling along a cliff edge, war horses rearing, lanterns swinging wildly, mist and dark pine silhouettes.",
+      "action": "Veer turns his head with a cruel smile under his black hood while Lakshya jumps from the carriage in mid-motion.",
+      "shot": "Wide dynamic action shot with speed blur and swinging lantern light, betrayal-revealed mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202759,
+      "characters": [ { "id": "guard", "look": "black_guard" }, { "id": "lakshya", "look": "travel_road" } ],
+      "scene": "Mountain road at night, ring of black-clad guards closing in, carriage stopped behind, lanterns on the ground, mist curling around their boots.",
+      "action": "Guards spread into a tightening circle, blades drawn and mocking grins visible, while Lakshya stands alone in the centre.",
+      "shot": "Wide high angle shot of the encircling ring, cold lantern light in mist, surrounded mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202760,
+      "characters": [ { "id": "guard", "look": "black_guard" }, { "id": "lakshya", "look": "travel_road" } ],
+      "scene": "Same mountain road at night, slashes of silver sword energy cutting arcs through the mist, sparks scattering off stone.",
+      "action": "The guards rush in at once, silver energy trailing from their blades as Lakshya twists between the strikes.",
+      "shot": "Low angle wide action shot with silver streak trails, cold light, no-way-out mood."
+    }
+  ]
+}

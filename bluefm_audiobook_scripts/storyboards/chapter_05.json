@@ -1,0 +1,204 @@
+{
+  "project_name": "chapter_05_anime",
+  "chapter_key": "chapter_05",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202670,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "dark_avenger": { "outfit": "torn dark shirt with faint dried stains (non-graphic), dark trousers, faint golden shimmer along the arms", "ref_images": [] },
+        "rising_aura": { "outfit": "torn dark shirt, sleeves pushed up, golden energy rising off his shoulders, hair lifted by the pressure", "ref_images": [] }
+      }
+    },
+    "lavish": {
+      "base": "22-year-old anime male, tall, light skin, slicked-back black hair now disordered, narrow arrogant eyes, sharp jaw.",
+      "looks": {
+        "begging": { "outfit": "torn light sleeping robe, bandaged wrist, kneeling on the floor with his hands clasped together", "ref_images": [] }
+      }
+    },
+    "harsh": {
+      "base": "24-year-old anime male, tall and powerful, light skin, short spiky black hair, sharp hawk-like eyes, strong jaw, faint scar on the eyebrow.",
+      "looks": {
+        "black_cultivator": { "outfit": "fitted black training robe with dark red trim, wrapped forearms, silver wrist guard, long dark coat", "ref_images": [] },
+        "violet_aura": { "outfit": "black training robe with dark red trim, coat snapping outward, violet light coiling around both fists", "ref_images": [] }
+      }
+    },
+    "trilok": {
+      "base": "60-year-old anime male clan head, tall and thin, light skin, silver-streaked hair tied back, calm deep-set eyes, short moustache, dignified presence.",
+      "looks": {
+        "clan_head_robe": { "outfit": "long formal charcoal robe with a wide sash and a plain silver clasp, simple wooden staff", "ref_images": [] }
+      }
+    },
+    "shivendra": {
+      "base": "48-year-old anime male clan elder, heavy powerful build, light skin, thick black hair streaked grey and swept back, hard narrow eyes, strong jaw, short moustache.",
+      "looks": {
+        "anger_robe": { "outfit": "deep maroon formal robe with a broad dark sash, heavy silver clasp, black under-robe", "ref_images": [] }
+      }
+    },
+    "elder": {
+      "base": "middle-aged and older anime men and women of the clan council, greying hair, formal posture, faces varied but kept small in frame.",
+      "looks": {
+        "council_robe": { "outfit": "dark grey and brown formal robes with wide sashes, one plain hairpin", "ref_images": [] }
+      }
+    },
+    "guard": {
+      "base": "adult anime male guards, broad build, plain faces under dark hoods.",
+      "looks": {
+        "black_guard": { "outfit": "black hooded training uniform with a cloth mask at the neck, short blade at the hip", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202671,
+      "characters": [ { "id": "lavish", "look": "begging" }, { "id": "lakshya", "look": "dark_avenger" } ],
+      "scene": "Ruined inner room of a traditional Japanese house at night, broken shoji panels, scattered tatami, one flickering lamp, cold blue light through the shattered wall.",
+      "action": "Lavish kneels with his forehead nearly on the floor and hands clasped in plea while Lakshya stands over him without expression.",
+      "shot": "High angle wide shot over Lakshya's shoulder, cold light with one warm lamp, humiliating submission mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202672,
+      "characters": [ { "id": "lakshya", "look": "dark_avenger" }, { "id": "lavish", "look": "begging" } ],
+      "scene": "Same ruined room, a fallen shoji frame cast aside, lamp glow across the tatami, dust drifting in the still air.",
+      "action": "Lakshya's hand closes over the back of Lavish's head while Lavish's shoulders slump and his arms drop away, face turned from camera.",
+      "shot": "Medium shot from behind Lakshya, lamp light falling across the floor, finality mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202673,
+      "characters": [ { "id": "lakshya", "look": "rising_aura" } ],
+      "scene": "Same ruined room at night, broken beams, tatami, a single lamp, gold particles streaming upward through the cold air.",
+      "action": "Lakshya stands alone with his head tipped back and both fists open as a surge of golden energy lifts his hair and the dust around him.",
+      "shot": "Low angle hero shot with light bursting upward, gold against cold blue, breakthrough mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202674,
+      "characters": [ { "id": "guard", "look": "black_guard" } ],
+      "scene": "Deep underground stone vault, a heavy iron-banded door blasted off its hinges, rubble and dust across the floor, blue torch flames along the walls.",
+      "action": "Black-clad guards shield their faces as light and dust pour out of the shattered vault doorway.",
+      "shot": "Wide low angle shot down the corridor, blue torchlight and dust rays, violent-release mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202675,
+      "characters": [ { "id": "harsh", "look": "violet_aura" } ],
+      "scene": "Same underground vault corridor, stone pillars cracked, dust heavy in the air, violet light washing over the torch flames.",
+      "action": "Harsh rises from a stone platform inside the vault with violet energy boiling off his shoulders and his coat lifting.",
+      "shot": "Medium shot from a low angle, violet glow with harsh shadows, terrifying-awakening mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202676,
+      "characters": [ { "id": "harsh", "look": "violet_aura" }, { "id": "guard", "look": "black_guard" } ],
+      "scene": "Perimeter wall of the traditional estate at night, gate lanterns burning, a ring of black-clad guards along the wall, mist low to the ground.",
+      "action": "Harsh sweeps one arm forward and the guards fan out to encircle the house, blades catching the lantern light.",
+      "shot": "Wide high angle shot of the closing ring, warm lanterns and cold mist, tightening-trap mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202677,
+      "characters": [ { "id": "lakshya", "look": "dark_avenger" }, { "id": "harsh", "look": "violet_aura" } ],
+      "scene": "Ruined inner courtyard at night, fallen beams and cracked paving, dust hanging in the moonlight, lantern glow from the house behind.",
+      "action": "Lakshya lifts his head from behind the rubble and meets Harsh's gaze across the courtyard; Harsh stops dead.",
+      "shot": "Wide standoff shot with both figures small in frame, cold moonlight, suffocating silence mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202678,
+      "characters": [ { "id": "harsh", "look": "violet_aura" }, { "id": "lakshya", "look": "dark_avenger" } ],
+      "scene": "Same ruined courtyard at night, broken paving, dust, moonlight split by a violent energy trail.",
+      "action": "Harsh lunges with a tiger-like striking punch wrapped in violet energy while Lakshya braces his stance.",
+      "shot": "Dynamic low angle shot with speed lines, harsh rim light, predator-attack mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202679,
+      "characters": [ { "id": "lakshya", "look": "rising_aura" }, { "id": "harsh", "look": "violet_aura" } ],
+      "scene": "Same ruined courtyard at night, a blast ring of gold and violet energy spreading across the stones, debris suspended in the air.",
+      "action": "Their fists meet in the centre of frame, a shockwave cracking the paving beneath their feet.",
+      "shot": "Low angle clash shot with radial blur, blazing gold and violet light, thunderous impact mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202680,
+      "characters": [ { "id": "harsh", "look": "violet_aura" } ],
+      "scene": "Same ruined courtyard at night, settling dust, a long crack running across the stone, violet energy crawling over the ground.",
+      "action": "Harsh laughs with a cruel twist of his mouth and raises both fists as his aura thickens around him.",
+      "shot": "Medium shot from a low side angle, hard violet rim light, murderous-confidence mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202681,
+      "characters": [ { "id": "trilok", "look": "clan_head_robe" }, { "id": "harsh", "look": "violet_aura" } ],
+      "scene": "Open courtyard of the traditional estate at night, wide stone ground, lanterns along the low wall, thin mist, moonlight behind the rooftops.",
+      "action": "Trilok drops from the night sky with wind tearing at his robe and lands between the two fighters with one hand raised.",
+      "shot": "Wide low angle heroic entrance shot, silver moonlight behind him, sudden halt mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202682,
+      "characters": [ { "id": "elder", "look": "council_robe" } ],
+      "scene": "Same night courtyard, lantern row, mist at knee height, council members standing close together near the wall.",
+      "action": "Several council elders gasp and press a hand to their chests, faces draining as they look past the fighters.",
+      "shot": "Medium group shot, warm lantern light and cold mist, shock wave mood."
+    },
+    {
+      "id": 13,
+      "t_start": 120,
+      "t_end": 130,
+      "seed": 202683,
+      "characters": [ { "id": "shivendra", "look": "anger_robe" }, { "id": "trilok", "look": "clan_head_robe" } ],
+      "scene": "Same night courtyard, crowd parted in a narrow lane, lantern light falling on a strip of stone paving, mist drifting.",
+      "action": "Shivendra steps out of the crowd with one arm thrust forward, shouting, while Trilok turns his head toward him.",
+      "shot": "Wide shot along the crowd lane with Shivendra in the middle distance, hard lantern light, accusation mood."
+    },
+    {
+      "id": 14,
+      "t_start": 130,
+      "t_end": 140,
+      "seed": 202684,
+      "characters": [ { "id": "lakshya", "look": "dark_avenger" } ],
+      "scene": "Same night courtyard, wide empty stone ground around him, hostile crowd arrayed in the shadows beyond, lantern row, mist.",
+      "action": "Lakshya stands alone in the open with hands loose at his sides, chin lifted, every eye in the crowd fixed on him.",
+      "shot": "Wide lonely shot with the crowd blurred at the edges, cold moonlight and warm lantern rim, isolated-defiance mood."
+    }
+  ]
+}

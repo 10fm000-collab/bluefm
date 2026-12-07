@@ -1,0 +1,182 @@
+{
+  "project_name": "chapter_07_anime",
+  "chapter_key": "chapter_07",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202700,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "formal_dark": { "outfit": "plain dark kimono-style formal robe with a simple sash, hair combed back, faint golden shimmer at the wrists", "ref_images": [] },
+        "cave_fighter": { "outfit": "dark travel robe with the sleeves pushed up, cloth belt, golden light wrapping both fists", "ref_images": [] }
+      }
+    },
+    "harsh": {
+      "base": "24-year-old anime male, tall and powerful, light skin, short spiky black hair, sharp hawk-like eyes, strong jaw, faint scar on the eyebrow.",
+      "looks": {
+        "black_cultivator": { "outfit": "fitted black training robe with dark red trim, wrapped forearms, silver wrist guard, long dark coat", "ref_images": [] },
+        "violet_aura": { "outfit": "black training robe with dark red trim, coat snapping outward, violet light coiling around both fists", "ref_images": [] }
+      }
+    },
+    "trilok": {
+      "base": "60-year-old anime male clan head, tall and thin, light skin, silver-streaked hair tied back, calm deep-set eyes, short moustache, dignified presence.",
+      "looks": {
+        "clan_head_robe": { "outfit": "long formal charcoal robe with a wide sash and a plain silver clasp, simple wooden staff", "ref_images": [] }
+      }
+    },
+    "disciple": {
+      "base": "teenage anime clan members, slender builds, light skin, varied short hair, tense young faces.",
+      "looks": {
+        "training_robe": { "outfit": "simple slate-blue training robes with cloth belts, wrapped shins, short blades", "ref_images": [] }
+      }
+    },
+    "corpse": {
+      "base": "shambling mummified humanoid forms, dried parchment skin stretched over bone, hollow eye sockets with a faint cold glow, no visible wounds or gore.",
+      "looks": {
+        "risen_corpse": { "outfit": "decayed ancient cloth wrappings, tattered hem, dust and stone grit", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202701,
+      "characters": [ { "id": "lakshya", "look": "formal_dark" }, { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Wide stone terrace of a mountain estate at dusk, low balustrade, stepped path down to a dark valley, orange and violet sky with towering clouds.",
+      "action": "Lakshya walks up the stone path while the gathered clan members turn to stare, whispers moving through the crowd.",
+      "shot": "Wide shot from behind the crowd, dramatic dusk sky, arrival-of-a-legend mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202702,
+      "characters": [ { "id": "harsh", "look": "violet_aura" }, { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same stone terrace at dusk, balustrade, lantern posts, violet light bleeding across the paving, dust lifting in the air.",
+      "action": "Harsh clenches both fists as a brutal violet aura flares off him, and the disciples beside him flinch back a step.",
+      "shot": "Low angle medium shot, violet rim light against dusk orange, killing-intent mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202703,
+      "characters": [ { "id": "lakshya", "look": "formal_dark" } ],
+      "scene": "Same stone terrace at dusk, balustrade and lantern posts, valley below, warm sunset glow on one side and cold blue shadow on the other.",
+      "action": "Lakshya stands unimpressed with his arms loose, eyes calm and fixed forward, faint gold light steady around him.",
+      "shot": "Centred medium shot with split warm-cool lighting, unshaken resolve mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202704,
+      "characters": [ { "id": "trilok", "look": "clan_head_robe" }, { "id": "lakshya", "look": "formal_dark" } ],
+      "scene": "Same stone terrace at dusk, lantern posts along the balustrade, huge amber sky with streaked clouds behind, crowd gathered in a wide arc.",
+      "action": "Trilok steps forward and gestures toward the mountain behind him, speaking to the whole family while Lakshya looks up at him.",
+      "shot": "Medium wide shot from a low angle, warm sunset backlight, solemn proclamation mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202705,
+      "characters": [],
+      "scene": "Massive circular stone door carved with serpent patterns set into a mountain cliff, sliding open with a deep rumble, torch braziers along the path, dust and pale golden light spilling from the widening gap, twilight sky above.",
+      "action": "The ancient stone door grinds open on its own, revealing a glowing passage beyond, no people visible.",
+      "shot": "Wide symmetrical establishing shot, gold light bursting from the doorway, forbidden-ground mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202706,
+      "characters": [ { "id": "lakshya", "look": "formal_dark" }, { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Vast stone chamber inside the mountain cavern, towering wall torches igniting one by one, serpent reliefs carved deep into the walls, dust hanging in the new light.",
+      "action": "Lakshya and the disciples step in and stop, staring up as torch flames race along the walls above them.",
+      "shot": "Wide low angle shot with the torch line receding into darkness, warm gold against cold depth, awe-struck mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202707,
+      "characters": [ { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same stone chamber, floor littered with dust and bone-dry cloth, a torch lowered to light the ground, long shadows thrown across the stones.",
+      "action": "A young female disciple recoils with both hands at her mouth, pointing at a dried corpse lying at her feet.",
+      "shot": "High angle shot over her shoulder down to the corpse, harsh torch light, sudden-horror mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202708,
+      "characters": [ { "id": "harsh", "look": "black_cultivator" }, { "id": "corpse", "look": "risen_corpse" } ],
+      "scene": "Same stone chamber, a corpse sprawled across broken floor stones, dust clouds kicked up, torch flames bending from the force.",
+      "action": "Harsh strides forward like a hunting tiger and drives a heavy palm strike down into the corpse.",
+      "shot": "Low angle wide action shot with dust burst, harsh orange light, arrogant-violence mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202709,
+      "characters": [ { "id": "corpse", "look": "risen_corpse" }, { "id": "harsh", "look": "black_cultivator" } ],
+      "scene": "Same stone chamber, the same corpse now arching up off the floor, its wrappings straining, a sickly pale glow in its eye sockets.",
+      "action": "The corpse rises with a violent shudder and its shadowed aura pushes Harsh back a step.",
+      "shot": "Extreme low angle shot with the corpse looming, sickly pale glow, dread-reversal mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202710,
+      "characters": [ { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same stone chamber, the great stone door sealed shut behind them, disciples scattered across the floor, torches flaring, dust everywhere.",
+      "action": "Disciples run in panic toward the sealed stone door and hammer on it with both palms.",
+      "shot": "Wide shot down the chamber toward the closed door, frantic torch light, trapped-panic mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202711,
+      "characters": [ { "id": "lakshya", "look": "cave_fighter" }, { "id": "corpse", "look": "risen_corpse" } ],
+      "scene": "Same stone chamber, a corpse driven back against a carved pillar, the stone behind it cracked from impact, golden light flaring.",
+      "action": "Lakshya plants a golden fist into the corpse, the impact printed as a glowing mark on its chest.",
+      "shot": "Dynamic medium action shot with gold flare and stone chips flying, first-counter mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202712,
+      "characters": [ { "id": "harsh", "look": "violet_aura" }, { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same stone chamber, a knot of disciples crowding near the wall, dust swirling, violet pressure distorting the torch flames.",
+      "action": "Harsh roars and shoves the disciples aside with both arms, clearing a path forward.",
+      "shot": "Medium wide shot from a low angle with bodies pushed out of frame, harsh violet light, raging-ego mood."
+    },
+    {
+      "id": 13,
+      "t_start": 120,
+      "t_end": 130,
+      "seed": 202713,
+      "characters": [ { "id": "disciple", "look": "training_robe" }, { "id": "corpse", "look": "risen_corpse" } ],
+      "scene": "Same stone chamber, bodies of several corpses across the floor beginning to twitch, wrappings shifting, dust rising, torchlight flickering.",
+      "action": "A disciple screams and points as multiple corpses push up off the floor at once.",
+      "shot": "Wide high angle shot with the rising figures spread across the frame, cold pale glow in the torchlight, overwhelming dread mood."
+    }
+  ]
+}

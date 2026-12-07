@@ -1,0 +1,201 @@
+{
+  "project_name": "chapter_08_anime",
+  "chapter_key": "chapter_08",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202710,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "cave_fighter": { "outfit": "dark travel robe with a torn sleeve, cloth belt, wrapped forearms, golden energy glow around both fists", "ref_images": [] },
+        "cave_calm": { "outfit": "dark travel robe, sleeves rolled up, a plain cloth belt, faint gold shimmer along the arms", "ref_images": [] }
+      }
+    },
+    "golden_snake": {
+      "base": "a majestic golden serpent spirit, long and slender, glowing amber scales, translucent light trails along its coils, calm wise eyes, no legs, floating in the air.",
+      "looks": {
+        "spirit_coiled": { "outfit": "translucent golden body wrapped in drifting sparkles, faint rune sigils glittering along its spine", "ref_images": [] }
+      }
+    },
+    "harsh": {
+      "base": "24-year-old anime male, tall and powerful, light skin, short spiky black hair, sharp hawk-like eyes, strong jaw, faint scar on the eyebrow.",
+      "looks": {
+        "black_cultivator": { "outfit": "fitted black training robe with dark red trim, wrapped forearms, silver wrist guard, long dark coat", "ref_images": [] }
+      }
+    },
+    "heir": {
+      "base": "young anime clan disciples, average builds, light skin, hair in varied short styles, tense young faces.",
+      "looks": {
+        "disciple_robe": { "outfit": "simple slate-blue training robes with cloth belts, wrapped shins, short blades", "ref_images": [] }
+      }
+    },
+    "undead": {
+      "base": "shambling mummified humanoid forms, dried parchment skin, hollow eye sockets with faint pale glow, no visible wounds or gore.",
+      "looks": {
+        "frozen_corpse": { "outfit": "decayed ancient cloth wrappings, tattered hem, dust and stone grit", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202711,
+      "characters": [ { "id": "harsh", "look": "black_cultivator" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Vast stone chamber inside a mountain cavern, serpent reliefs cut deep into the walls, wall torches burning low, grey dust on the floor, cold blue haze at the far end.",
+      "action": "Harsh stands with a hand pressed over his mouth in fear while disciples slump against the wall, staring at the looming shadows.",
+      "shot": "Wide high angle shot over the group, dim orange torches against cold blue void, hopeless mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202712,
+      "characters": [ { "id": "golden_snake", "look": "spirit_coiled" }, { "id": "lakshya", "look": "cave_calm" } ],
+      "scene": "Same stone chamber, a spiral of golden light coiling in the air beside a broken stone pillar, dust glittering inside the glow.",
+      "action": "The golden serpent spirit coils in mid-air with a faint smile, its head tilted toward Lakshya as he listens intently.",
+      "shot": "Medium two-shot with the golden spirit dominating the left of frame, warm gold light, whispered-secret mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202713,
+      "characters": [ { "id": "lakshya", "look": "cave_calm" } ],
+      "scene": "Same stone chamber, torchlight flickering across the carved walls, dust drifting, faint gold reflection on the floor stones.",
+      "action": "Lakshya's eyes flare with light and his mouth curves into a confident smile as he raises one fist.",
+      "shot": "Close-up with strong side light, bright gold sparkle in the eyes, sudden-hope mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202714,
+      "characters": [ { "id": "lakshya", "look": "cave_fighter" }, { "id": "undead", "look": "frozen_corpse" } ],
+      "scene": "Same stone chamber, cracked floor slabs, a mummified figure standing in a storm of swirling dust, golden afterimages filling the air.",
+      "action": "Lakshya drives a barrage of golden glowing punches into the mummy-like figure, its body shuddering under each strike.",
+      "shot": "Dynamic wide action shot with radial speed lines, blazing gold against cold stone, overwhelming barrage mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202715,
+      "characters": [ { "id": "lakshya", "look": "cave_fighter" } ],
+      "scene": "Same stone chamber, a cluster of dried husks collapsing on the floor, thin streams of gold light being drawn upward, dark stone behind.",
+      "action": "Lakshya holds one palm out as gold essence streams out of the crumbling corpses and vanishes into his hand.",
+      "shot": "Medium shot from a low angle, gold vortex against grey stone, quiet dread power mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202716,
+      "characters": [ { "id": "heir", "look": "disciple_robe" }, { "id": "harsh", "look": "black_cultivator" } ],
+      "scene": "Same stone chamber, a ring of disciples staring at a heap of grey ash on the floor, torch flames leaning in the disturbed air.",
+      "action": "Disciples shout and point at the crumbled ash while Harsh freezes with his jaw tight and eyes wide.",
+      "shot": "Wide group shot with the ash pile centred in the foreground, warm torch light, disbelief mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202717,
+      "characters": [ { "id": "lakshya", "look": "cave_calm" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber, a loose line of exhausted disciples facing him, torches guttering, dust dancing in the light.",
+      "action": "Lakshya raises one hand in a clear order while the disciples straighten up and nod, gripping their blades.",
+      "shot": "Medium wide shot from behind Lakshya, strong warm rim light, rallying-the-troops mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202718,
+      "characters": [ { "id": "heir", "look": "disciple_robe" }, { "id": "undead", "look": "frozen_corpse" } ],
+      "scene": "Same stone chamber, a chaotic press of bodies near the wall, scattered debris, dust clouds catching the torchlight.",
+      "action": "Several disciples grapple a mummified figure down onto the stone floor, straining with their whole bodies.",
+      "shot": "Wide chaotic action shot with dust haze, harsh torch light, desperate struggle mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202719,
+      "characters": [],
+      "scene": "Overhead view of the same stone chamber, the floor revealed as a vast carved circular formation pattern of interlocking rings and serpent motifs, faint blue lines glowing in the grooves.",
+      "action": "Blue light slowly traces the ancient array across the whole floor, no people visible.",
+      "shot": "Top-down wide establishing shot, glowing blue geometry over grey stone, hidden-design-revealed mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202720,
+      "characters": [ { "id": "undead", "look": "frozen_corpse" } ],
+      "scene": "Dream vision of the same chamber long ago, pale grey mist, faded ghostly figures of robed clan members standing in the array, translucent and silent.",
+      "action": "Ghostly robed figures fade in and out of the mist while mummified bodies kneel at their feet, unmoving.",
+      "shot": "Wide dreamlike shot with heavy mist and pale blue light, mournful memory mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202721,
+      "characters": [ { "id": "lakshya", "look": "cave_calm" } ],
+      "scene": "Inner vision: dark air filled with concentric rings of glowing talisman sigils, faint white-blue script floating in layered circles, no floor or walls.",
+      "action": "Lakshya stands in the middle of rotating sigil rings with both palms open, sigils lighting up one after another.",
+      "shot": "Medium wide shot from a slightly high angle, layered blue-white glow, secret-path-revealed mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202722,
+      "characters": [ { "id": "lakshya", "look": "cave_calm" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber cleared of ash, a tall plain stone door at the far end, torches steady, thin smoke drifting.",
+      "action": "The disciples turn toward Lakshya and bow slightly, waiting for his decision, while he looks at the door.",
+      "shot": "Wide shot down the chamber toward the door, warm torch perspective, uncertain-crossroads mood."
+    },
+    {
+      "id": 13,
+      "t_start": 120,
+      "t_end": 130,
+      "seed": 202723,
+      "characters": [],
+      "scene": "Same stone chamber's far end, where a seated skeletal relic wrapped in ancient cloth rests on a stone dais, nine spheres of light blooming above it in the dark air.",
+      "action": "Nine glowing spheres of different brightness appear and spread into a slow ring above the seated relic.",
+      "shot": "Extreme wide shot with the nine spheres arcing overhead, sacred gold light in darkness, awe mood."
+    },
+    {
+      "id": 14,
+      "t_start": 130,
+      "t_end": 140,
+      "seed": 202724,
+      "characters": [ { "id": "heir", "look": "disciple_robe" }, { "id": "harsh", "look": "black_cultivator" } ],
+      "scene": "Same chamber under the nine floating spheres, light pooling on the stone floor, a single bronze sword glowing faintly at the edge of the ring.",
+      "action": "The crowd surges toward the spheres while Harsh shoves past them, eyes locked on the glowing bronze sword.",
+      "shot": "Wide dynamic shot with spheres in the foreground, gold bloom and blurred crowd, greedy frenzy mood."
+    },
+    {
+      "id": 15,
+      "t_start": 140,
+      "t_end": 150,
+      "seed": 202725,
+      "characters": [ { "id": "lakshya", "look": "cave_calm" } ],
+      "scene": "Close view of the seated skeletal relic on the stone dais, its hand resting on a small golden emblem, faint script etched densely along the arm bones.",
+      "action": "Lakshya kneels, bows with palms together, then lifts the golden emblem and two forearm bones from the relic's hand.",
+      "shot": "Extreme close-up on hands and bones, warm gold glimmer with dark background, solemn inheritance mood."
+    }
+  ]
+}

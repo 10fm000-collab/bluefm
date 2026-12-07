@@ -1,0 +1,151 @@
+{
+  "project_name": "chapter_11_anime",
+  "chapter_key": "chapter_11",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202770,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "road_fighter": { "outfit": "dark travel robe with a torn hem, cloth belt, forearm wraps, golden glow around both fists and faint rune light at the brow", "ref_images": [] },
+        "road_drained": { "outfit": "dark travel robe, sleeves pushed up, wet hair stuck to his forehead, a small leather pouch at the hip", "ref_images": [] },
+        "road_seal": { "outfit": "dark travel robe, cloth belt, a pale glowing seal floating just above his open palm", "ref_images": [] }
+      }
+    },
+    "veer": {
+      "base": "40-year-old anime male warrior leader, tall and lean, tanned skin, black hair tied in a short knot, narrow sharp eyes, calm cruel mouth, thin scar along the jaw.",
+      "looks": {
+        "black_coat": { "outfit": "long black travel coat over a dark chest wrap, wide cloth belt, silver bracers, blade at the hip", "ref_images": [] },
+        "staggering": { "outfit": "long black travel coat torn at the shoulder, chest wrap visible, silver bracers cracked, hair coming loose", "ref_images": [] }
+      }
+    },
+    "guard": {
+      "base": "adult anime male guards, broad build, plain faces under dark hoods.",
+      "looks": {
+        "black_guard": { "outfit": "black hooded travel uniform with a cloth mask at the neck, short blade at the hip, leather wraps", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202771,
+      "characters": [ { "id": "veer", "look": "black_coat" }, { "id": "lakshya", "look": "road_fighter" } ],
+      "scene": "Mountain road at night, overturned lanterns, slit parchment and scattered stones, mist crawling low, dark pine trees leaning over the cliff.",
+      "action": "Veer narrows his eyes at Lakshya across the road, one hand rising to signal his men forward.",
+      "shot": "Medium shot from behind the guards' shoulders, cold lantern light, calculating-villain mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202772,
+      "characters": [ { "id": "lakshya", "look": "road_fighter" }, { "id": "guard", "look": "black_guard" } ],
+      "scene": "Same mountain road, air distorted by pressure waves, dust and gravel lifting off the ground.",
+      "action": "Lakshya throws a whirl of golden fist strikes that sends three guards tumbling backward into the dust.",
+      "shot": "Dynamic low angle shot with radial blur and golden trails, overwhelming-power mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202773,
+      "characters": [ { "id": "veer", "look": "black_coat" }, { "id": "lakshya", "look": "road_fighter" } ],
+      "scene": "Same mountain road, bodies of guards sprawled among broken lanterns, mist thickening.",
+      "action": "Veer launches forward in a rush toward Lakshya, coat streaming behind him, one fist cocked back.",
+      "shot": "Low tracking shot with heavy speed lines, cold blue night light, veteran-attack mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202774,
+      "characters": [ { "id": "lakshya", "look": "road_drained" } ],
+      "scene": "Same mountain road, close on the gravel and fallen lantern light, sweat beads catching the glow, faint gold sparks fading.",
+      "action": "Lakshya presses a hand to his chest and breathes hard, exhaustion pulling at his expression.",
+      "shot": "Close-up from a slightly high angle, dim warm lantern light, running-on-empty mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202775,
+      "characters": [ { "id": "lakshya", "look": "road_seal" } ],
+      "scene": "Same mountain road, a pale glowing seal hovering in the air above his palm, ripples of light spreading outward.",
+      "action": "Lakshya snaps his fingers into a hand seal and a pale luminous glyph blooms above his palm.",
+      "shot": "Medium close-up with the glyph lighting his face, cold white-blue glow, clever-turn mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202776,
+      "characters": [ { "id": "veer", "look": "staggering" }, { "id": "lakshya", "look": "road_fighter" } ],
+      "scene": "Same mountain road, waves of pale mental energy rippling through the mist, lantern light bending.",
+      "action": "Veer sways drunkenly with unfocused eyes as Lakshya drives a heavy golden punch into his head.",
+      "shot": "Wide action shot with rippling energy waves, gold against cold night, turn-of-the-tide mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202777,
+      "characters": [ { "id": "veer", "look": "staggering" }, { "id": "lakshya", "look": "road_seal" } ],
+      "scene": "Same mountain road, the air thick with overlapping rings of pale light, mist shredded into strands.",
+      "action": "Lakshya presses both palms forward and a second wave of mental energy slams over Veer, who stumbles back.",
+      "shot": "Low angle wide shot with layered glowing rings, blazing pale light, unrelenting-pressure mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202778,
+      "characters": [ { "id": "guard", "look": "black_guard" } ],
+      "scene": "Same mountain road, survivors backing away among fallen lanterns, faces pale, mist swirling around their knees.",
+      "action": "Remaining guards stumble backwards, weapons lowered, terror written plainly on their faces.",
+      "shot": "Medium group shot with cold light from behind, fear-breaking mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202779,
+      "characters": [ { "id": "lakshya", "look": "road_fighter" } ],
+      "scene": "Same mountain road, dust settling over fallen figures and scattered gear, a single lantern still burning on the gravel.",
+      "action": "Lakshya stands alone at the centre of the road, breathing hard, fists still glowing faintly gold.",
+      "shot": "Wide silhouette shot with lantern glow low in frame, aftermath mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202780,
+      "characters": [ { "id": "lakshya", "look": "road_fighter" } ],
+      "scene": "Same mountain road, thin streams of golden light rising from the ground and drifting toward him, dust glowing in the air.",
+      "action": "Lakshya opens both arms as golden essence streams into his body, the light coiling around his chest.",
+      "shot": "Medium wide shot with light funnelling inward, gold bloom against blue night, replenishing-power mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202781,
+      "characters": [ { "id": "lakshya", "look": "road_drained" } ],
+      "scene": "Same mountain road at the darkest hour, fog thickening across the cliff, the sky turning faint violet before dawn.",
+      "action": "Lakshya stares at his own open palm where the golden light keeps sputtering out, brow furrowed in confusion.",
+      "shot": "Close-up on his palm and face with faint violet sky behind, quiet mystery mood."
+    }
+  ]
+}

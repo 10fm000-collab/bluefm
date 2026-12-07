@@ -1,0 +1,100 @@
+{
+  "project_name": "chapter_03_anime",
+  "chapter_key": "chapter_03",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202640,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "torn_training": { "outfit": "torn white shirt with the sleeves rolled up, dark trousers, faint golden lines glowing along his arms and collarbone", "ref_images": [] },
+        "cold_calm": { "outfit": "clean dark grey shirt with sleeves rolled, dark trousers, faint golden shimmer around the hands", "ref_images": [] }
+      }
+    },
+    "latika": {
+      "base": "20-year-old anime female, slender, light skin, long dark brown hair with side bangs, large dark eyes, delicate features, soft rose lips.",
+      "looks": {
+        "startled": { "outfit": "loose pale pink home dress with a light shawl slipping off one shoulder, hair slightly messy", "ref_images": [] }
+      }
+    },
+    "harsha": {
+      "base": "65-year-old anime female, short and bony, weathered light skin, thin grey hair pulled into a tight bun, sharp narrow eyes, deep frown lines.",
+      "looks": {
+        "old_maid": { "outfit": "simple dark brown house robe with a plain shawl, thin silver bangle, holding nothing", "ref_images": [] },
+        "armed": { "outfit": "same dark brown robe, holding a curved sickle with a dull reddish blade, sleeve pushed up", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202641,
+      "characters": [ { "id": "lakshya", "look": "torn_training" } ],
+      "scene": "Empty Japanese house interior at night, wooden floor and shoji screens, a single paper lamp, cold blue moonlight, a coiled golden shadow of a serpent reflected on the wall.",
+      "action": "Lakshya sits cross-legged with his eyes closed as a huge golden serpent-shaped aura flares up around him, rippling across the floorboards.",
+      "shot": "Wide symmetrical shot, deep blue room with a blazing golden centre, rebirth-of-power mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202642,
+      "characters": [ { "id": "lakshya", "look": "torn_training" } ],
+      "scene": "Same night room interior, wooden floor and shoji screens, lamp light dimmed, four bright golden lines of light rising up his forearms.",
+      "action": "Lakshya looks down at his own arms in surprise as four separate golden threads of light pulse under the skin of his wrists.",
+      "shot": "Close-up on the forearms and face, warm golden glow against cool blue, wonder and thrill mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202643,
+      "characters": [ { "id": "latika", "look": "startled" }, { "id": "harsha", "look": "old_maid" } ],
+      "scene": "Wooden corridor of a traditional Japanese house at night, shoji panels along one side, moonlight stripes on the floorboards, long shadows from a hanging lamp.",
+      "action": "Latika walks quickly down the corridor beside old Harsha, who leans toward her speaking in a low voice with a sharp sidelong glance.",
+      "shot": "Medium tracking shot from ahead of them, cool moonlight and one warm lamp, creeping menace mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202644,
+      "characters": [ { "id": "lakshya", "look": "cold_calm" }, { "id": "latika", "look": "startled" } ],
+      "scene": "End of the night corridor where it opens into the moonlit courtyard, sliding door pushed open, cold blue light washing in.",
+      "action": "Lakshya steps out of the dark room into the corridor with a cold half-smile while Latika freezes mid-step, eyes wide.",
+      "shot": "Low angle wide shot from the courtyard side, backlit silhouette with edge light, chilling return mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202645,
+      "characters": [ { "id": "harsha", "look": "armed" }, { "id": "lakshya", "look": "cold_calm" } ],
+      "scene": "Moonlit courtyard of a traditional Japanese house, stone paving, a low wooden fence, dry branches, cold blue light and drifting dust.",
+      "action": "Old Harsha lunges forward swinging the curved sickle low toward Lakshya's neck while he pivots slightly, eyes locked on the blade.",
+      "shot": "Dynamic side angle with motion blur on the blade, cold moonlight with a sharp glint, lethal strike mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202646,
+      "characters": [ { "id": "lakshya", "look": "cold_calm" }, { "id": "harsha", "look": "armed" } ],
+      "scene": "Same moonlit courtyard, stone paving, low fence, dry branches, dust swirling around their feet in the cold light.",
+      "action": "Lakshya bends backward at an impossible angle as the sickle whistles past his face, one hand trailing near the ground.",
+      "shot": "Extreme close-up freeze-frame style, blade just past his cheek, cold blue light with gold glint, miraculous dodge mood."
+    }
+  ]
+}

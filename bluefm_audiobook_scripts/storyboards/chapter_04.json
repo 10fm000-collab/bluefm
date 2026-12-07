@@ -1,0 +1,277 @@
+{
+  "project_name": "chapter_04_anime",
+  "chapter_key": "chapter_04",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202650,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "dark_avenger": {
+          "outfit": "torn dark shirt with faint dried stains (non-graphic), dark trousers, golden energy veins glowing along both arms",
+          "ref_images": []
+        },
+        "battle": {
+          "outfit": "torn dark shirt, sleeves rolled, blazing golden aura and floating golden dust around him",
+          "ref_images": []
+        }
+      }
+    },
+    "lavish": {
+      "base": "22-year-old anime male, tall, broad shoulders, light skin, slicked-back black hair, narrow arrogant eyes, sharp jaw, expensive look.",
+      "looks": {
+        "bandaged": {
+          "outfit": "light sleeping robe over bandaged shoulder and wrist, hair loose, pale and frightened",
+          "ref_images": []
+        }
+      }
+    },
+    "lokesh": {
+      "base": "55-year-old anime male elder, lean and tall, light skin, grey hair combed back, thin lined face, cold narrow eyes, short grey beard.",
+      "looks": {
+        "grey_elder_robe": {
+          "outfit": "loose grey traditional robe with a wide cloth belt, plain cloth shoes",
+          "ref_images": []
+        }
+      }
+    },
+    "harsh": {
+      "base": "24-year-old anime male, tall and powerful, light skin, short spiky black hair, sharp hawk-like eyes, strong jaw, faint scar on the eyebrow.",
+      "looks": {
+        "black_cultivator": {
+          "outfit": "fitted black training robe with dark red trim, wrapped forearms, silver wrist guard",
+          "ref_images": []
+        }
+      }
+    },
+    "guard": {
+      "base": "adult anime male guards, broad build, plain faces partially hidden by shadows, uniform black clothing.",
+      "looks": {
+        "black_guard": {
+          "outfit": "black hooded training uniform with cloth mask at the neck, short blade at the hip",
+          "ref_images": []
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202651,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "dark_avenger"
+        }
+      ],
+      "scene": "Moonlit courtyard of a traditional Japanese house, cracked stone paving, low wooden fence, dry branches, golden dust streaming upward like fireflies.",
+      "action": "Lakshya stands with arms slightly spread as thin streams of golden light lift from the ground into his chest, his head tilted back and eyes half closed.",
+      "shot": "Wide shot with golden light columns, cool moonlight background, absorbing-power mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202652,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "dark_avenger"
+        }
+      ],
+      "scene": "Dark room interior at night, wooden floor, dim lamp, floating pages of a glowing golden book made of light hovering in the air.",
+      "action": "Lakshya reaches toward a luminous floating manuscript, golden script glowing as faint letters dissolve into sparks around his hand.",
+      "shot": "Medium shot from the side, warm manuscript glow on his face, revelation mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202653,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "battle"
+        }
+      ],
+      "scene": "Night courtyard, stone paving, low fence, cold moonlight, golden ring-shaped shockwave spreading across the ground.",
+      "action": "Lakshya throws a controlled punch into the air, a golden serpent-shaped afterimage snapping out from his fist and coiling forward.",
+      "shot": "Dynamic low angle shot, golden trails against blue night, new-technique mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202654,
+      "characters": [
+        {
+          "id": "lavish",
+          "look": "bandaged"
+        },
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        }
+      ],
+      "scene": "Inner room of a traditional Japanese house at night, futon on tatami, low table with a single lamp, shoji screens, warm dim amber light and long shadows.",
+      "action": "Lavish lies on the futon clutching the blanket, eyes flickering nervously, while Lokesh sits beside him with folded arms, calm and cold.",
+      "shot": "Medium high angle shot over the futon, warm lamp glow and deep shadows, uneasy waiting mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202655,
+      "characters": [
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        },
+        {
+          "id": "lavish",
+          "look": "bandaged"
+        }
+      ],
+      "scene": "Same inner room at night, futon on tatami, low table lamp, shoji screens, cold draught making the paper panels tremble.",
+      "action": "Lokesh rises halfway to his feet, staff in hand, head snapping toward the dark doorway while Lavish shrinks back on the futon.",
+      "shot": "Wide shot with the doorway in deep shadow, warm lamp versus blackness, intruder-alert mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202656,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "dark_avenger"
+        }
+      ],
+      "scene": "Same inner room at night, futon on tatami, low table lamp, shoji screens, the doorway behind him spilling cold blue light.",
+      "action": "Lakshya steps out of the darkness into the lamp light, torn clothes hanging off him, golden aura thin and cold around his shoulders.",
+      "shot": "Slow reveal medium shot, half his body still in shadow, ominous and menacing mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202657,
+      "characters": [
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        },
+        {
+          "id": "lakshya",
+          "look": "dark_avenger"
+        }
+      ],
+      "scene": "Same inner room at night, futon on tatami, low table lamp knocked askew, shoji screens, dust lifting from the floorboards.",
+      "action": "Lokesh drives a heavy open-palm strike toward Lakshya, who braces to meet it with his forearm raised.",
+      "shot": "Wide action shot with visible wind pressure lines, harsh amber light, violent impact mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202658,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "dark_avenger"
+        },
+        {
+          "id": "lavish",
+          "look": "bandaged"
+        }
+      ],
+      "scene": "Same inner room at night, shattered low table and broken shoji panels, lamp fallen and flickering, debris scattered across the tatami, golden shockwave ring hanging in the air.",
+      "action": "Lakshya stands at the centre of the blast while Lavish curls away on the futon, covering his head with both arms.",
+      "shot": "Wide dramatic shot with debris frozen mid-air, amber and gold lighting, overwhelming force mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202659,
+      "characters": [
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        }
+      ],
+      "scene": "Same ruined room at night, broken furniture, flickering lamp, a thin haze of dust in the light, golden dust drifting across the floorboards.",
+      "action": "Close on Lokesh's furious face as yellowish grit-like energy coats both his palms and climbs up his forearms.",
+      "shot": "Extreme close-up on hands and face, harsh low light, cornered-rage mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202660,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "battle"
+        },
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        }
+      ],
+      "scene": "Same ruined room at night, broken furniture, dust haze, two opposing energy trails meeting in the middle of the room.",
+      "action": "Lakshya and Lokesh both lunge, fists colliding in a burst of gold and ochre light in the centre of the frame.",
+      "shot": "Low angle clash shot with radial motion blur, blazing mixed light, decisive blow mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202661,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "battle"
+        },
+        {
+          "id": "lokesh",
+          "look": "grey_elder_robe"
+        }
+      ],
+      "scene": "Collapsed wall of the traditional house at night, pile of broken beams and plaster, cold moonlight pouring through the ruined opening, golden dust settling.",
+      "action": "Lakshya hauls Lokesh up out of the rubble by the collar with a cold smile, dust sliding off the elder's shoulders.",
+      "shot": "Medium low angle shot, cold moonlight with warm gold accents, domination mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202662,
+      "characters": [
+        {
+          "id": "lakshya",
+          "look": "battle"
+        },
+        {
+          "id": "lavish",
+          "look": "bandaged"
+        }
+      ],
+      "scene": "Same ruined room at night, broken beams and scattered tatami, single flickering lamp, deep shadows, cold air visible as faint mist.",
+      "action": "Lakshya turns from the collapsed wall toward Lavish, who presses himself against the far wall, hands raised in pleading.",
+      "shot": "Over-the-shoulder shot from behind Lavish, low warm light and long shadows, inescapable judgement mood."
+    }
+  ]
+}

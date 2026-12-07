@@ -1,0 +1,198 @@
+{
+  "project_name": "chapter_01_anime",
+  "chapter_key": "chapter_01",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202601,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "traveler_worn": { "outfit": "torn off-white cotton shirt and worn trousers stained with mud and dark dried patches, cloth satchel and a shallow woven basket of herbs in hand, scuffed shoes, dust on arms", "ref_images": [] },
+        "home_clean": { "outfit": "simple grey shirt and dark trousers, clean, hair slightly combed, no basket", "ref_images": [] },
+        "battle": { "outfit": "torn white shirt, sleeves rolled, faint golden energy glow around the fists and forearms, hair windblown", "ref_images": [] }
+      }
+    },
+    "latika": {
+      "base": "20-year-old anime female, slender, light skin, long dark brown hair with side bangs, large dark eyes, delicate features, soft rose lips.",
+      "looks": {
+        "home_lounging": { "outfit": "loose pale pink home dress with a light shawl loosely over the shoulders, bare feet, small silver earrings", "ref_images": [] },
+        "smug": { "outfit": "same pale pink home dress, arms crossed, chin raised, mocking half-smile", "ref_images": [] }
+      }
+    },
+    "lavish": {
+      "base": "22-year-old anime male, tall, broad shoulders, light skin, slicked-back black hair, narrow arrogant eyes, sharp jaw, expensive look.",
+      "looks": {
+        "noble_robe": { "outfit": "open dark blue silk robe worn loosely over a light undershirt, gold trim, jade ring, dishevelled collar", "ref_images": [] },
+        "angry": { "outfit": "same dark blue silk robe, now half open, clenched fists, hair falling loose over the forehead", "ref_images": [] }
+      }
+    },
+    "crowd": {
+      "base": "unnamed anime bystanders, mixed adult men and women of the town, simple modern clothing, generic faces kept small or turned away.",
+      "looks": {
+        "townsfolk": { "outfit": "casual jackets, cardigans, aprons over shirts, shoulder bags, shopping baskets", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202602,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" }, { "id": "crowd", "look": "townsfolk" } ],
+      "scene": "Busy Japanese-style shopping street in late afternoon, covered arcade with hanging paper lanterns and blurred shop awnings, vending machines at the corner, warm sunlight slanting between buildings, wet stone pavement reflecting light.",
+      "action": "Lakshya walks slowly down the middle of the street carrying a herb basket, exhausted, while passing townsfolk turn their heads to stare at his torn, filthy clothes.",
+      "shot": "Wide angle tracking shot, low sun behind him, warm golden rim light, curious and slightly awkward mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202603,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" }, { "id": "crowd", "look": "townsfolk" } ],
+      "scene": "Same busy Japanese-style shopping street, camera closer to the arcade entrance, blurred lanterns and shop signs as colour shapes, wet pavement reflections, late afternoon glow.",
+      "action": "Two townsfolk lean toward each other whispering behind a hand while Lakshya passes; he keeps walking with a faint tired smile.",
+      "shot": "Medium over-the-shoulder shot from behind the whispering pair, shallow depth of field, soft warm light, gossipy and hushed mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202604,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" }, { "id": "latika", "look": "home_lounging" } ],
+      "scene": "Memory flashback: quiet Japanese riverside embankment at sunset, long grass, distant railway bridge, huge orange and violet sky with towering clouds, light particles floating in the air.",
+      "action": "Younger Lakshya and Latika stand facing each other at the riverbank, shy and smiling, a faint glowing outline framing them as a remembered image.",
+      "shot": "Medium two-shot, golden hour backlight, dreamy blooming highlights, nostalgic and tender mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202605,
+      "characters": [],
+      "scene": "Traditional Japanese house interior at night, wooden floor and sliding shoji door, a single candle on a low table, soft amber pool of light, long shadows across tatami, half-open window letting in blue moonlight.",
+      "action": "The sliding door stands slightly open with warm candlelight spilling out into the dark corridor, no people visible, suggesting a private room inside.",
+      "shot": "Wide doorway shot from the dark corridor, warm amber versus cool blue contrast, tense and secretive mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202606,
+      "characters": [ { "id": "latika", "look": "home_lounging" }, { "id": "lavish", "look": "noble_robe" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle on a low table, soft amber light, folded bedding in the corner, moonlight through paper panels.",
+      "action": "Latika sits close beside Lavish on the floor leaning against his shoulder, smiling softly, while he rests one arm behind her, both seen in silhouette-soft candlelight.",
+      "shot": "Medium shot through a doorway frame, warm candle glow, shallow focus, intimate and uneasy mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202607,
+      "characters": [ { "id": "lavish", "look": "noble_robe" }, { "id": "latika", "look": "smug" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle on a low table, soft amber light, folded bedding in the corner, moonlight through paper panels.",
+      "action": "Latika leans back with a mocking, satisfied smile while Lavish laughs quietly, one hand raised as if explaining something clever, both lit from below by the candle.",
+      "shot": "Close-up two-shot, low candle light and deep shadows, conspiratorial and cold mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202608,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" } ],
+      "scene": "Dark wooden corridor outside the candle-lit room at night, shoji panels on one side, moonlight falling in pale blue stripes across the floorboards.",
+      "action": "Lakshya stands rigid outside the sliding door, head lowered, fists clenched so hard his arms tremble, a faint golden aura leaking from his shoulders.",
+      "shot": "Close-up from the side, cold blue moonlight on half his face, burning restrained rage in the mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202609,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" }, { "id": "latika", "look": "home_lounging" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle on a low table now knocked aside, warm amber light flickering, torn paper door hanging open.",
+      "action": "Lakshya bursts through the torn sliding door as Latika scrambles back, eyes wide with fear, one hand raised defensively.",
+      "shot": "Wide dramatic shot from inside the room, door splinters flying, hard amber backlight, shock and confrontation mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202610,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" }, { "id": "latika", "look": "smug" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle guttering on the low table, warm amber light, torn paper door behind them.",
+      "action": "Lakshya laughs bitterly with his head tilted back while Latika looks away, arms folded, avoiding his eyes.",
+      "shot": "Medium over-the-shoulder shot from behind Lakshya, warm flickering light, bitter and humiliating mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202611,
+      "characters": [ { "id": "lavish", "look": "noble_robe" }, { "id": "latika", "look": "smug" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle guttering on the low table, warm amber light, torn paper door behind them.",
+      "action": "Lavish steps forward with a smug tilt of the chin, gesturing dismissively toward the doorway while Latika smirks beside him.",
+      "shot": "Low angle medium shot, candle light from below the faces, arrogant and oppressive mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202612,
+      "characters": [ { "id": "lakshya", "look": "traveler_worn" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle guttering on the low table, warm amber light, torn paper door behind them.",
+      "action": "Close on Lakshya's hands: nails digging into his own palms, small dark drops falling onto his torn sleeve; his jaw is locked tight.",
+      "shot": "Extreme close-up of the hands and forearm, warm rim light, quiet seething fury in the mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202613,
+      "characters": [ { "id": "lavish", "look": "angry" } ],
+      "scene": "Same traditional Japanese house interior at night, wooden floor and shoji screens, candle knocked over, warm amber light turning hard, torn paper door behind them.",
+      "action": "Lavish swings a huge fist toward the camera, body twisted into the punch, eyes narrowed, dust and paper scraps swirling in the air.",
+      "shot": "Dynamic low angle wide shot with slight motion blur on the fist, harsh amber light, sudden violence and impact mood."
+    },
+    {
+      "id": 13,
+      "t_start": 120,
+      "t_end": 130,
+      "seed": 202614,
+      "characters": [ { "id": "lakshya", "look": "battle" } ],
+      "scene": "Night training courtyard outside the house, stone paving and low wooden fence, bare tree branches, cold blue moonlight, faint golden dust glittering in the air around him.",
+      "action": "Lakshya stands alone in the courtyard with golden energy curling around his arms and fists, eyes closed, breathing steady amid swirling leaves.",
+      "shot": "Wide symmetrical shot, cool moonlight with a warm golden counter-glow, gathering-power mood."
+    },
+    {
+      "id": 14,
+      "t_start": 130,
+      "t_end": 140,
+      "seed": 202615,
+      "characters": [ { "id": "lakshya", "look": "battle" }, { "id": "lavish", "look": "angry" } ],
+      "scene": "Same night courtyard with stone paving, low fence and bare branches, cold moonlight, golden and violet energy streaks cutting through the air, dust rising from the ground.",
+      "action": "Lakshya lunges forward roaring while Lavish braces himself, their auras colliding in a burst of light between them.",
+      "shot": "Low angle action shot with radial motion blur, harsh mixed lighting, explosive clash mood."
+    },
+    {
+      "id": 15,
+      "t_start": 140,
+      "t_end": 150,
+      "seed": 202616,
+      "characters": [ { "id": "lakshya", "look": "battle" }, { "id": "lavish", "look": "angry" } ],
+      "scene": "Same night courtyard with stone paving, low fence and bare branches, cold moonlight, a crater of cracked stone in the middle, dust drifting in the light beams.",
+      "action": "Lavish is thrown backwards through the air, arms flung wide, while Lakshya stands planted in the foreground, fist still extended, breath steaming in the cold.",
+      "shot": "Wide low angle shot from behind Lakshya, dramatic backlight and dust rays, first victory mood."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "project_name": "chapter_06_anime",
+  "chapter_key": "chapter_06",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202690,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "dark_avenger": { "outfit": "torn dark shirt with faint dried stains (non-graphic), dark trousers, faint golden shimmer along the arms", "ref_images": [] },
+        "formal_dark": { "outfit": "plain dark kimono-style formal robe with a simple sash, hair combed back, no ornament", "ref_images": [] }
+      }
+    },
+    "trilok": {
+      "base": "60-year-old anime male clan head, tall and thin, light skin, silver-streaked hair tied back, calm deep-set eyes, short moustache, dignified presence.",
+      "looks": {
+        "clan_head_robe": { "outfit": "long formal charcoal robe with a wide sash and a plain silver clasp, simple wooden staff", "ref_images": [] },
+        "night_robe": { "outfit": "dark slate house robe with a soft sash, no staff, hair loose over the shoulders", "ref_images": [] }
+      }
+    },
+    "elder": {
+      "base": "middle-aged and older anime men and women of the clan council, greying hair, formal posture, faces varied but kept small in frame.",
+      "looks": {
+        "council_robe": { "outfit": "dark grey and brown formal robes with wide sashes, one plain hairpin", "ref_images": [] }
+      }
+    },
+    "disciple": {
+      "base": "teenage anime clan members, slender builds, light skin, varied short hair, excited young faces.",
+      "looks": {
+        "training_robe": { "outfit": "simple slate-blue training robes with cloth belts, wrapped shins, no weapons", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202691,
+      "characters": [ { "id": "trilok", "look": "clan_head_robe" }, { "id": "lakshya", "look": "dark_avenger" } ],
+      "scene": "Open night courtyard of a mountain estate, lantern row along the low wall, thin mist, moonlit roofs behind, a silent crowd standing in shadow.",
+      "action": "Trilok raises one hand to halt the crowd while Lakshya stands ready with his shoulders squared.",
+      "shot": "Wide shot with Lakshya small in the centre and the raised hand in the foreground, silver moonlight, reprieve mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202692,
+      "characters": [ { "id": "elder", "look": "council_robe" }, { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same night courtyard, council members and young clan members crowding the lantern-lit stone, mist curling at their feet.",
+      "action": "Elders and young disciples exchange startled glances, some whispering behind raised sleeves, others grinning.",
+      "shot": "Medium group shot across the crowd, warm lantern light and cool mist, murmuring-hope mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202693,
+      "characters": [ { "id": "trilok", "look": "clan_head_robe" } ],
+      "scene": "Same night courtyard, a stone lantern beside him, mist thinning, the crowd's shadows stretched long across the paving.",
+      "action": "Trilok lifts a small golden emblem between two fingers, letting it catch the lantern light as he speaks.",
+      "shot": "Close-up on the emblem and his hand with his face soft in the background, gold glint, grave decision mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202694,
+      "characters": [ { "id": "disciple", "look": "training_robe" } ],
+      "scene": "Same night courtyard, clusters of young clan members gathered under the lantern row, faces turned toward the clan head.",
+      "action": "Young disciples break into excited talk, one punching the air while others crowd closer to listen.",
+      "shot": "Wide shot of the animated crowd, warm lantern glow, stirred-ambition mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202695,
+      "characters": [ { "id": "trilok", "look": "night_robe" }, { "id": "lakshya", "look": "formal_dark" } ],
+      "scene": "Quiet tatami room of the estate at night, open shoji onto a moonlit garden, a low table with one lamp, two floor cushions.",
+      "action": "Trilok leans forward and speaks in a low voice while Lakshya kneels opposite him, listening intently.",
+      "shot": "Intimate low two-shot across the lamp, warm lamp against blue moonlight, secret-instruction mood."
+    }
+  ]
+}

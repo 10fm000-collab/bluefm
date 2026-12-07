@@ -1,0 +1,176 @@
+{
+  "project_name": "chapter_09_anime",
+  "chapter_key": "chapter_09",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202730,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "cave_talisman": { "outfit": "dark travel robe, sleeves pushed up, cloth belt, faint white-blue talisman light circling his wrists", "ref_images": [] },
+        "cave_cold": { "outfit": "dark travel robe with a torn sleeve, cloth belt, faint dried stains on the hem (non-graphic), hair swept back", "ref_images": [] },
+        "cave_travel": { "outfit": "dark travel robe, cloth belt, small leather pouch at the hip, faint gold glow at the fingertips", "ref_images": [] }
+      }
+    },
+    "harsh": {
+      "base": "24-year-old anime male, tall and powerful, light skin, short spiky black hair, sharp hawk-like eyes, strong jaw, faint scar on the eyebrow.",
+      "looks": {
+        "enraged": { "outfit": "fitted black training robe with dark red trim, wrapped forearms, silver wrist guard, long dark coat flaring in an aura", "ref_images": [] }
+      }
+    },
+    "heir": {
+      "base": "young anime clan disciples, average builds, light skin, varied short hair, frightened but defiant faces.",
+      "looks": {
+        "disciple_robe": { "outfit": "simple slate-blue training robes with cloth belts, wrapped shins, short blades", "ref_images": [] }
+      }
+    },
+    "shivendra": {
+      "base": "48-year-old anime male clan elder, heavy powerful build, light skin, thick black hair streaked grey and swept back, hard narrow eyes, strong jaw, short moustache.",
+      "looks": {
+        "anger_robe": { "outfit": "deep maroon formal robe with a broad dark sash, heavy silver clasp, black under-robe", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202731,
+      "characters": [ { "id": "lakshya", "look": "cave_talisman" } ],
+      "scene": "Dark stone chamber interior, concentric rings of glowing runes painted in the air, faint white-blue script spiralling upward, dust sparkling in the light.",
+      "action": "Lakshya sits cross-legged with palms upturned as rings of glowing runes spin slowly around him.",
+      "shot": "Centred medium shot with rune rings framing him, blue-white glow against black, awakening-ritual mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202732,
+      "characters": [ { "id": "lakshya", "look": "cave_talisman" } ],
+      "scene": "Same dark stone chamber, five concentric layers of talisman sigils stacked in the air like translucent walls of light.",
+      "action": "Lakshya presses both hands forward and the five sigil layers lock together with a burst of pale light.",
+      "shot": "Wide shot from a low angle with the layered sigils filling the frame, cool radiant glow, breakthrough mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202733,
+      "characters": [ { "id": "lakshya", "look": "cave_talisman" } ],
+      "scene": "Same stone chamber, the sigils now bursting outward as rings of light, stone walls catching the brightness.",
+      "action": "Lakshya rises with both arms spread as a shockwave of white-blue light blasts out from his chest.",
+      "shot": "Low angle hero shot with light burst and lens flare, explosive ascension mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202734,
+      "characters": [ { "id": "harsh", "look": "enraged" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber, wall torches leaning sideways from the pressure in the air, disciples pressed back against the carved wall.",
+      "action": "Harsh turns toward Lakshya with a bitter, furious face, his fists shaking, while disciples stare at him.",
+      "shot": "Medium shot from a low angle, harsh orange torch rim light, humiliated rage mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202735,
+      "characters": [ { "id": "harsh", "look": "enraged" } ],
+      "scene": "Same stone chamber, air cracking with violet pressure waves, dust lifting from every surface.",
+      "action": "Harsh erupts in a violent violet aura, his coat snapping outward as floor dust blows away from him.",
+      "shot": "Wide low angle shot with radial violet glow, terrifying-pressure mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202736,
+      "characters": [ { "id": "lakshya", "look": "cave_cold" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber, disciples retreating toward the walls, the floor cracked from the pressure, torches flaring.",
+      "action": "Lakshya steps forward alone with a faint smile, one fist drawn back and trailing golden light.",
+      "shot": "Medium shot from behind the retreating disciples, gold against violet, unshaken-confidence mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202737,
+      "characters": [ { "id": "harsh", "look": "enraged" }, { "id": "lakshya", "look": "cave_cold" } ],
+      "scene": "Same stone chamber, two opposing auras distorting the air between them, dust whirling in the gap.",
+      "action": "Harsh points at Lakshya and shouts his threat, veins standing out on his neck, while Lakshya's eyes narrow to ice.",
+      "shot": "Tight two-shot across the gap, split violet and gold lighting, edge-of-violence mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202738,
+      "characters": [ { "id": "lakshya", "look": "cave_cold" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber, a settling hush, torches burning straight again, a few disciples frozen mid-step.",
+      "action": "Lakshya turns his cold stare from the fallen figure toward two disciples in the crowd, who recoil.",
+      "shot": "Over-the-shoulder wide shot with those two small in frame, cold gold light, chilling-predator mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202739,
+      "characters": [ { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Same stone chamber, row of disciples on their knees facing him, torchlight low, dust settling on the stones.",
+      "action": "Disciples press their palms together in a hurried oath, heads lowered, one trembling visibly.",
+      "shot": "Wide low shot along the kneeling row, warm torch glow, fear-sworn-allegiance mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202740,
+      "characters": [ { "id": "lakshya", "look": "cave_travel" } ],
+      "scene": "Same stone chamber, a ransacked corner, a leather ring-pouch and herb bundles scattered, faint sparkle of many small stones inside the pouch.",
+      "action": "Lakshya kneels and sweeps several small spirit stones and bundled herbs into his pouch with quick, practised hands.",
+      "shot": "Close-medium shot from a high angle, warm torch light on scatter, looting-the-spoils mood."
+    },
+    {
+      "id": 11,
+      "t_start": 100,
+      "t_end": 110,
+      "seed": 202741,
+      "characters": [ { "id": "lakshya", "look": "cave_travel" }, { "id": "heir", "look": "disciple_robe" } ],
+      "scene": "Outside a mountain cliff face at dusk, massive circular stone door grinding open, orange sky with towering clouds, disciples and elders crowded in the field below.",
+      "action": "The great stone door swings open and the survivors step out into the dusk while the waiting crowd surges forward.",
+      "shot": "Wide low angle establishing shot, dramatic dusk sky, triumphant-return mood."
+    },
+    {
+      "id": 12,
+      "t_start": 110,
+      "t_end": 120,
+      "seed": 202742,
+      "characters": [ { "id": "lakshya", "look": "cave_travel" }, { "id": "shivendra", "look": "anger_robe" } ],
+      "scene": "Open field below the mountain cliff at dusk, lanterns on poles, long banners stirring, crowded families waiting behind a rope line.",
+      "action": "Lakshya bows with his hands together and lifts a small golden emblem from his ring while Shivendra pushes through the crowd toward him.",
+      "shot": "Medium wide shot with the emblem glowing bright, warm dusk gold, confrontation-brewing mood."
+    },
+    {
+      "id": 13,
+      "t_start": 120,
+      "t_end": 130,
+      "seed": 202743,
+      "characters": [ { "id": "shivendra", "look": "anger_robe" }, { "id": "lakshya", "look": "cave_travel" } ],
+      "scene": "Same open field at dusk, crowd flinching back in a widening circle, lantern light swinging, dust kicked up around their feet.",
+      "action": "Shivendra lunges at Lakshya with an open palm wrapped in violent crimson light, face twisted in fury.",
+      "shot": "Dynamic low angle action shot with motion blur and red aura flare, murderous-rage mood."
+    }
+  ]
+}

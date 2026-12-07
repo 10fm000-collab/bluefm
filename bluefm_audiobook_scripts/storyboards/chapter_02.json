@@ -1,0 +1,152 @@
+{
+  "project_name": "chapter_02_anime",
+  "chapter_key": "chapter_02",
+  "global_style": "Japanese anime feature-film key visual in the style of Makoto Shinkai's 'Your Name', clean thin line art, soft cel shading, hyper-detailed painterly background, vivid saturated sky gradient, towering detailed clouds, golden-hour or twilight glow, volumetric light rays, sparkling light particles, soft lens flare and bloom, wet-street and window reflections, rich colors, cinematic 16:9 composition. Not photorealistic, not a photo, not 3D render, not live action, not western cartoon.",
+  "render": {
+    "width": 1024,
+    "height": 576,
+    "base_seed": 202620,
+    "use_reference_images": false,
+    "use_kv_cache": true,
+    "refs_strict": false,
+    "resume": true,
+    "make_contact_sheet": true,
+    "contact_cols": 4
+  },
+  "characters": {
+    "lakshya": {
+      "base": "18-year-old anime male, lean athletic build, light skin, messy black hair falling over the forehead, sharp dark brown eyes, thin scar line on the left cheekbone, tired but determined face.",
+      "looks": {
+        "beaten": { "outfit": "torn white shirt soaked dark with grime, one sleeve ripped at the shoulder, reddish bruises on jaw and forearms (non-graphic), hair matted, bare feet", "ref_images": [] },
+        "awakened": { "outfit": "same torn white shirt but now surrounded by glowing golden snake-shaped light coiling around his arms and back", "ref_images": [] },
+        "meditating": { "outfit": "torn white shirt, sitting cross-legged, faint golden markings glowing along his arms and collarbone", "ref_images": [] }
+      }
+    },
+    "latika": {
+      "base": "20-year-old anime female, slender, light skin, long dark brown hair with side bangs, large dark eyes, delicate features, soft rose lips.",
+      "looks": {
+        "home_lounging": { "outfit": "loose pale pink home dress with a light shawl loosely over the shoulders, bare feet, small silver earrings", "ref_images": [] }
+      }
+    },
+    "lavish": {
+      "base": "22-year-old anime male, tall, broad shoulders, light skin, slicked-back black hair, narrow arrogant eyes, sharp jaw, expensive look.",
+      "looks": {
+        "defeated": { "outfit": "dark blue silk robe badly torn at the chest, dirt smeared across one cheek, hair loose over the eyes", "ref_images": [] }
+      }
+    },
+    "lokesh": {
+      "base": "55-year-old anime male elder, lean and tall, light skin, grey hair combed back, thin lined face, cold narrow eyes, short grey beard.",
+      "looks": {
+        "grey_elder_robe": { "outfit": "loose grey traditional robe with a wide cloth belt, wooden staff in hand, plain cloth shoes", "ref_images": [] }
+      }
+    },
+    "golden_snake": {
+      "base": "colossal sacred golden serpent spirit, luminous scaled body the size of a cathedral, glowing amber eyes, drifting gold dust and halos of light.",
+      "looks": {
+        "spirit_form": { "outfit": "no clothing; body made of flowing golden light and translucent scales", "ref_images": [] }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "t_start": 0,
+      "t_end": 10,
+      "seed": 202621,
+      "characters": [ { "id": "lavish", "look": "defeated" }, { "id": "latika", "look": "home_lounging" } ],
+      "scene": "Night courtyard outside a traditional Japanese house, cracked stone paving, low wooden fence, bare tree branches, cold blue moonlight with warm amber light spilling from an open door.",
+      "action": "Lavish lies crumpled against the low fence while Latika stands frozen a few steps away, staring at him in disbelief with a hand over her mouth.",
+      "shot": "Wide shot, cool moonlight with warm door glow, stunned silence mood."
+    },
+    {
+      "id": 2,
+      "t_start": 10,
+      "t_end": 20,
+      "seed": 202622,
+      "characters": [ { "id": "lakshya", "look": "awakened" } ],
+      "scene": "Same night courtyard, cracked stone paving, bare branches, cold moonlight, golden particles spiralling upward into the dark sky.",
+      "action": "Lakshya stands with his head thrown back and both fists raised, a violent surge of golden energy exploding outward from his body in a ring.",
+      "shot": "Low angle hero shot, golden light blasting upward, overwhelming power mood."
+    },
+    {
+      "id": 3,
+      "t_start": 20,
+      "t_end": 30,
+      "seed": 202623,
+      "characters": [ { "id": "lakshya", "look": "awakened" }, { "id": "lokesh", "look": "grey_elder_robe" } ],
+      "scene": "Same night courtyard, cracked stone paving, bare branches, cold moonlight, dust hanging in the air, an arched wooden gate behind them.",
+      "action": "Lakshya turns sharply toward the gate while Elder Lokesh stands in the gateway, staff planted, glaring with cold grey eyes.",
+      "shot": "Over-the-shoulder shot from behind Lakshya, hard rim light on the elder, sudden dread mood."
+    },
+    {
+      "id": 4,
+      "t_start": 30,
+      "t_end": 40,
+      "seed": 202624,
+      "characters": [ { "id": "lokesh", "look": "grey_elder_robe" }, { "id": "lakshya", "look": "beaten" } ],
+      "scene": "Same night courtyard, cracked stone paving, bare branches, cold moonlight, dust lifting from the ground.",
+      "action": "Lokesh drives a heavy palm strike into Lakshya's chest while shielding Lavish behind his back; Lakshya is knocked backwards off his feet.",
+      "shot": "Wide action shot with speed lines, stark moonlight, betrayal and shock mood."
+    },
+    {
+      "id": 5,
+      "t_start": 40,
+      "t_end": 50,
+      "seed": 202625,
+      "characters": [ { "id": "lakshya", "look": "beaten" } ],
+      "scene": "Same night courtyard, cracked stone paving, bare branches, cold moonlight, faint golden sparks dying out in the air.",
+      "action": "Lakshya kneels on the stones, one hand pressed to his chest, golden light draining away from his arms back into nothing, head bowed.",
+      "shot": "Close-up from a low angle, cold desaturated light, crushing loss mood."
+    },
+    {
+      "id": 6,
+      "t_start": 50,
+      "t_end": 60,
+      "seed": 202626,
+      "characters": [ { "id": "lakshya", "look": "beaten" } ],
+      "scene": "Empty Japanese house interior at night, bare wooden floor and shoji screens, a single unlit paper lamp, cold blue moonlight through the panels, nobody else present.",
+      "action": "Lakshya lies alone on the floor curled slightly to one side, eyes open and wet, one hand loose on the boards, completely still.",
+      "shot": "High angle wide shot looking down, cold blue light, lonely despair mood."
+    },
+    {
+      "id": 7,
+      "t_start": 60,
+      "t_end": 70,
+      "seed": 202627,
+      "characters": [ { "id": "lakshya", "look": "meditating" } ],
+      "scene": "Dark empty room interior, wooden floor, moonlight stripes on the boards, a faint golden glow starting to bloom around the seated figure.",
+      "action": "Lakshya jolts upright, eyes wide, as a faint red-gold ripple of energy spreads across the floor beneath him.",
+      "shot": "Medium close-up, faint underlighting from the floor glow, eerie awakening mood."
+    },
+    {
+      "id": 8,
+      "t_start": 70,
+      "t_end": 80,
+      "seed": 202628,
+      "characters": [ { "id": "lakshya", "look": "meditating" }, { "id": "golden_snake", "look": "spirit_form" } ],
+      "scene": "Inner mindscape: endless calm golden ocean under a dark starry sky, floating light particles, a colossal sacred golden serpent coiled above the water filling the whole horizon.",
+      "action": "Lakshya floats cross-legged above the golden water, tiny before the enormous serpent, whose head lowers toward him with glowing amber eyes.",
+      "shot": "Extreme wide shot with the serpent dominating the frame, radiant golden bloom, awe and surrender mood."
+    },
+    {
+      "id": 9,
+      "t_start": 80,
+      "t_end": 90,
+      "seed": 202629,
+      "characters": [ { "id": "lakshya", "look": "meditating" }, { "id": "golden_snake", "look": "spirit_form" } ],
+      "scene": "Same golden inner ocean, starry dark sky, swirling light particles, an ancient glowing scroll of golden script unrolling in the air between them.",
+      "action": "Lakshya reaches out with both hands toward the floating glowing scroll while the serpent's massive head watches from above.",
+      "shot": "Medium shot from behind Lakshya, brilliant golden light on the scroll, sacred gift mood."
+    },
+    {
+      "id": 10,
+      "t_start": 90,
+      "t_end": 100,
+      "seed": 202630,
+      "characters": [ { "id": "lakshya", "look": "awakened" } ],
+      "scene": "Empty Japanese house interior at night, bare wooden floor and shoji screens, cold blue moonlight through panels, faint golden afterglow fading around him.",
+      "action": "Lakshya stands up alone, fists clenched at his sides, jaw set, eyes burning with resolve as the last golden sparks lift off his shoulders.",
+      "shot": "Medium low angle shot, cold blue with warm golden accent, vow-and-return mood."
+    }
+  ]
+}
